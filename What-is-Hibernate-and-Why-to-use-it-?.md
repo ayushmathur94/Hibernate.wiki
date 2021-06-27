@@ -1,4 +1,4 @@
-    Hibernate is an Obejct Relational Mapping (ORM) tool used to map java objects and database tables.
+ <code>   Hibernate is an Obejct Relational Mapping (ORM) tool used to map java objects and database tables.
 
 ![orm](https://github.com/ayushmathur94/Hibernate/blob/main/orm.JPG)
 
@@ -10,7 +10,7 @@
 
 ### How come Hibernate uses JPA Annotations ?
 
-   Hibernate is nothing but an implementation of JPA. JPA is just like an interface. JPA is like what to do and Hibernate is how to do 
+   <code> Hibernate is nothing but an implementation of JPA. JPA is just like an interface. JPA is like what to do and Hibernate is how to do 
    it.
    Hence we can use JPA annotations while connecting objects to our database. Hibernate provides JPA implementation hence we can use JPA 
    annotations as well as xml configurations to achieve this mapping.
@@ -19,14 +19,14 @@
 ![hibjpa](https://github.com/ayushmathur94/Hibernate/blob/main/Slide1.JPG)
 
 ### Why hibernate ? why not simple JDBC ?
-> Hibernate eliminates all the boiler-plate code that comes with JDBC.
-> It supports HQL (Hibernate Query Language) which is more object oriented.
-> It provides transaction management implicitly.
-> Hiberante throws JDBCException or HibernateException which are unchecked exceptions, so we don't need to worry about handling using try and catch. 
-> Hibernate supports caching for better performance.
+    >  Hibernate eliminates all the boiler-plate code that comes with JDBC.
+    > It supports HQL (Hibernate Query Language) which is more object oriented.
+    > It provides transaction management implicitly.
+    > Hiberante throws JDBCException or HibernateException which are unchecked exceptions, so we don't need to worry about handling 
+    using try and catch. 
+    > Hibernate supports caching for better performance.
 
-
-
+![whyhi](https://github.com/ayushmathur94/Hibernate/blob/main/whyhi.JPG)
 
 
 
