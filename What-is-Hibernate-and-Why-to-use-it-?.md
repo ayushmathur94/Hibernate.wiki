@@ -15,12 +15,16 @@
    Hence we can use JPA annotations while connecting objects to our database. Hibernate provides JPA implementation hence we can use JPA 
    annotations as well as xml configurations to achieve this mapping.
 
+
+![hibjpa](https://github.com/ayushmathur94/Hibernate/blob/main/Slide1.JPG)
+
 ### Why hibernate ? why not simple JDBC ?
 > Hibernate eliminates all the boiler-plate code that comes with JDBC.
 > It supports HQL (Hibernate Query Language) which is more object oriented.
 > It provides transaction management implicitly.
 > Hiberante throws JDBCException or HibernateException which are unchecked exceptions, so we don't need to worry about handling using try and catch. 
 > Hibernate supports caching for better performance.
+
 
 
 
