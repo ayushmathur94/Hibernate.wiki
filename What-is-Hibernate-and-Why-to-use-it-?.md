@@ -55,5 +55,30 @@ all these operations may be part of one transaction and once operations are done
     factory.close();
     session.close();
 
- 
+
+What are the important annotations used in Hibernate ?
+Important annotations used in Hibernate are : 
+
+1.) javax.persistence.Entity (@Entity) : 
+@Entity is used with model classes to specify that they are entity beans.
+
+2.) javax.persistence.Table (@Table) : 
+@Table is used with entity beans to define the corresponding tablename in database.
+
+3.) javax.persistence.Access (@Access) : 
+@Access is used to define the access type, either field or property. Default value is field and if we want hibernate to 
+use getter/setter methods then we need to set it to property. 
+eg. @Access(value=AccessType.PROPERTY)
+
+4.) javax.persistence.Id (@Id) : 
+@Id is used to define the primary key in the entity bean.
+
+5.) javax.persistence.EmbeddedId (@EmbeddedId) : 
+@EmbeddedId is used to define composite primary key in the entity bean. (composite primary key is pimary key made of more than one column)
+
+6.) javax.persistence.Column (@Column) : 
+@Column is used to define the column name in database table.
+
+7.)
+
 
