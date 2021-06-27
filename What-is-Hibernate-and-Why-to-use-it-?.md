@@ -1,4 +1,4 @@
-    Hibernate is an Obejct Relational Mapping (ORM) tool used to map java objects and database tables.
+    Hibernate is an Object Relational Mapping (ORM) tool used to map java objects and database tables.
 
 ![orm](https://github.com/ayushmathur94/Hibernate/blob/main/orm.JPG)
 
