@@ -45,6 +45,15 @@ It also provides methods for CRUD operations.
 Transaction specifies single/atomic units of work. i.e. we start a transaction in which we perform operations like CRUD operations 
 all these operations may be part of one transaction and once operations are done, we can commit it and if it is failing we can rollback it.
 
+    programmatically :
+    
+    SessionFactory factory = metadata.getSessionFactoryBuilder().build();
+    Session session = factory.openSession();
+    Transaction t = session.beginTransaction();
+    session.save(persistentObj);        // save , get , update , delete a model (entity bean)
+    t.commit();
+    factory.close();
+    session.close();
 
  
 
