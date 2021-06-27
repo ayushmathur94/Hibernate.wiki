@@ -27,7 +27,7 @@
 
 ### What are the important interfaces used in Hibernate ?
 <pre> 1.) Session Factory (org.hibernate.SessionFactory) 
- Instance of SessionFactory is used to retrive Session Object </pre>
+ Instance of SessionFactory is used to retrive Session Objects for database operations. 
 
 
 
