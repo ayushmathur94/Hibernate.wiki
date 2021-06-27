@@ -1,4 +1,4 @@
- <code>   Hibernate is an Obejct Relational Mapping (ORM) tool used to map java objects and database tables.
+    Hibernate is an Obejct Relational Mapping (ORM) tool used to map java objects and database tables.
 
 ![orm](https://github.com/ayushmathur94/Hibernate/blob/main/orm.JPG)
 
@@ -26,8 +26,8 @@
 ![whyhi](https://github.com/ayushmathur94/Hibernate/blob/main/whyhi.JPG)
 
 ### What are the important interfaces used in Hibernate ?
-<pre> 1.) Session Factory (org.hibernate.SessionFactory) 
- Instance of SessionFactory is used to retrive Session Objects for database operations. 
+    1.) Session Factory (org.hibernate.SessionFactory) 
+    Instance of SessionFactory is used to retrive Session Objects for database operations. 
 
 
 
