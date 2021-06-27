@@ -9,21 +9,19 @@
 
 
 ### How come Hibernate uses JPA Annotations ?
-
-   <code> Hibernate is nothing but an implementation of JPA. JPA is just like an interface. JPA is like what to do and Hibernate is how 
+<code> Hibernate is nothing but an implementation of JPA. JPA is just like an interface. JPA is like what to do and Hibernate is how 
    to do it. Hence we can use JPA annotations while connecting objects to our database. Hibernate provides JPA implementation hence we 
    can use JPA annotations as well as xml configurations to achieve this mapping.
-
 
 ![hibjpa](https://github.com/ayushmathur94/Hibernate/blob/main/Slide1.JPG)
 
 ### Why hibernate ? why not simple JDBC ?
 <code> > Hibernate eliminates all the boiler-plate code that comes with JDBC. </code> <br/>
 <code> > It supports HQL (Hibernate Query Language) which is more object oriented. </code> <br/>
-<code> > It provides transaction management implicitly. <code> <br/>
+<code> > It provides transaction management implicitly. </code> <br/>
 <code> > Hiberante throws JDBCException or HibernateException which are unchecked exceptions, so we don't need to worry about handling 
-    using try and catch. <code> <br/>
-<code> > Hibernate supports caching for better performance.
+    using try and catch. </code> <br/>
+<code> > Hibernate supports caching for better performance. </code> <br/>
 
 ![whyhi](https://github.com/ayushmathur94/Hibernate/blob/main/whyhi.JPG)
 
