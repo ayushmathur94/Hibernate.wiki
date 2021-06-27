@@ -25,6 +25,9 @@
 
 ![whyhi](https://github.com/ayushmathur94/Hibernate/blob/main/whyhi.JPG)
 
+### What are the important interfaces used in Hibernate ?
+<pre> 1.) Session Factory (org.hibernate.SessionFactory)
+Instance of SessionFactory is used to retrive Session Object
 
 
 
