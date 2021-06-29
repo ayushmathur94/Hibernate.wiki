@@ -77,6 +77,9 @@ eg. @Access(value=AccessType.PROPERTY)
 6.) javax.persistence.Column (@Column) : 
 @Column is used to define the column name in database table.
 
-7.)
+7.) javax.persostence.GeneratedValue (@GeneratedValue)
+@GeneratedValue is used to define the strategy to be used for generation of primary key. It is used in conjunction with javax.persistence.GenerationType enum. eg : GenerationType.IDENTITY 
+
+
 
 
