@@ -104,6 +104,44 @@ eg: Two Tables :  Employees    Address
 If Address is FK in Employees then we can use @PrimaryKeyJoinColumn on Address so that we do not end up adding some of those addresses 
 which are not present in Address Table.
 
+</pre>
+
+
+
+
+### What are the different types of assiciation mappings ?
+<pre> 1.) OneToOne
+eg Employee              Phone No.
+
+1 Employee is associated with 1 mobile number.
+oR
+1 mobile number is associated with 1 Employee
+
+code: @OneToOne(targetEntity=Cars.class)
+private Cars car;
+
+If we have two entity beans Engine and Cars,
+We will have car in Engine bean with OneToOne Mapping.  (1 engine can have 1 car / 1 car can have 1 engine)
+________________________________________________________________________________________________________________
+
+2.) ManyToOne
+Student               Address
+Many Students are stayning at one address.
+
+class Student{
+@ManyToOne(cascade=CascadeType.All)
+private Address address;
+}
+
+_________________________________________
+
+3.) ManyToMany  
+Student         Degree
+
+class Student{
+@ManyToMany(targetEntity=Degree.class, cascade={CascadeType.ALL})
+@JoinTable(name="DegreeStudentThirdTable", 
+joinColumns={@}) 
 
 
 
