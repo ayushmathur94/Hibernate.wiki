@@ -83,6 +83,28 @@ eg. @Access(value=AccessType.PROPERTY)
 7.) javax.persostence.GeneratedValue (@GeneratedValue)
 @GeneratedValue is used to define the strategy to be used for generation of primary key. It is used in conjunction with javax.persistence.GenerationType enum. eg : GenerationType.IDENTITY 
 
+8.) javax.persistence.OneToOne (@OneToOne)
+@OneToOne is used to deifne the one-to-one mapping between two entity beans.
+Similar Annotations are : 
+@OneToMany
+@ManyToOne
+@ManyToMany
+
+9.)org.hibernate.annotations.Cascade (@Cascade)
+@Cascade is used to define the cascading between two entity beans used with mappings.
+It works in conjunction with org.hibernate.annotations.CascadeType.
+
+10.) javax.persistence.PrimaryKeyJoinColumn (@PrimaryKeyJoinColumn)
+@PrimaryKeyJoinColumn is used to define property for foreign key. 
+It is used with : 
+org.hibernate.annotations.GenericGenerator
+org.hibernate.annotations.Parameter
+
+eg: Two Tables :  Employees    Address 
+If Address is FK in Employees then we can use @PrimaryKeyJoinColumn on Address so that we do not end up adding some of those addresses 
+which are not present in Address Table.
+
+
 
 
 
