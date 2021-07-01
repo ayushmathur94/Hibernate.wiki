@@ -29,9 +29,12 @@
 <pre> 1.) Session Factory (org.hibernate.SessionFactory) 
     Instance of SessionFactory is used to retrieve Session Objects for database operations. We need to
     initialize it once and can cache it to reuse it again and again. Its like one SessionFactory Object
-    per database connection. ie. Like 1 for mysql and 1 for oracle.
+    per database connection. ie. Like 1 for mysql and 1 for oracle. </pre>
 
- 2.)  Session (org.hibernate.Session)
+
+![sf](https://github.com/ayushmathur94/Hibernate/blob/main/sf.PNG)
+
+<pre> 2.)  Session (org.hibernate.Session)
 It is factory for transction i.e. It is from SessionFactory we get Session Object and from Session we get Transaction Object.
 Session Object is used for connecting application with persistent store like hibernate framework/DB. 
 It is used to get a physical connection with the database.
