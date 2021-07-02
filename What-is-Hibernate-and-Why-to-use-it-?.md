@@ -137,8 +137,7 @@ private Address address;
 _________________________________________
 
 **3.) ManyToMany**  
-Student         Degree
-
+<pre> Student               Degree </pre>
 
 ![mtm](https://github.com/ayushmathur94/Hibernate/blob/main/mtm.png)
 
