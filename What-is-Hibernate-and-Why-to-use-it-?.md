@@ -152,6 +152,17 @@ private List<Degree> degree;
 </pre>
 _____________________________________________________
 
+### What is Hibernate Configuration File ?
+
+Hibernate Configuration File contains database specific configurations and used to initialize SessionFactory.
+name: hibernate.cfg.xml
+
+
+
+
+
+
+If we need to connect to SQL then create another SessionFactory in hibernate configuration file.
 
  
 
