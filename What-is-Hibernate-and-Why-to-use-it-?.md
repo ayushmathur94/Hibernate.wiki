@@ -133,11 +133,12 @@ class Student{
 private Address address;
 }
 
+</pre>
 _________________________________________
 
-3.) ManyToMany  
+**3.) ManyToMany**  
 Student         Degree
-</pre>
+
 
 ![mtm](https://github.com/ayushmathur94/Hibernate/blob/main/mtm.png)
 
