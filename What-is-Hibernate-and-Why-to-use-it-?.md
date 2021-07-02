@@ -110,8 +110,8 @@ which are not present in Address Table.
 
 
 ### What are the different types of assiciation mappings ?
-<pre> 1.) OneToOne
-eg Employee              Phone No.
+ **1.) OneToOne**
+<pre> eg Employee              Phone No.
 
 1 Employee is associated with 1 mobile number.
 oR
@@ -121,11 +121,11 @@ code: @OneToOne(targetEntity=Cars.class)
 private Cars car;
 
 If we have two entity beans Engine and Cars,
-We will have car in Engine bean with OneToOne Mapping.  (1 engine can have 1 car / 1 car can have 1 engine)
+We will have car in Engine bean with OneToOne Mapping.  (1 engine can have 1 car / 1 car can have 1 engine)   </pre>
 ________________________________________________________________________________________________________________
 
-2.) ManyToOne
-Student               Address
+**2.) ManyToOne**
+<pre>eg  Student               Address
 Many Students are stayning at one address.
 
 class Student{
@@ -137,7 +137,7 @@ private Address address;
 _________________________________________
 
 **3.) ManyToMany**  
-<pre> Student               Degree </pre>
+<pre>eg  Student               Degree </pre>
 
 ![mtm](https://github.com/ayushmathur94/Hibernate/blob/main/mtm.png)
 
