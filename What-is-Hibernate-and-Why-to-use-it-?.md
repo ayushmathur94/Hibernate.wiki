@@ -138,10 +138,20 @@ _________________________________________
 3.) ManyToMany  
 Student         Degree
 
+
+
+
 class Student{
 @ManyToMany(targetEntity=Degree.class, cascade={CascadeType.ALL})
 @JoinTable(name="DegreeStudentThirdTable", 
-joinColumns={@}) 
+joinColumns={@JoinColumn(name="StudentId"})
+inverseJoinColumns={@JoinColumn(name="DegreeId")})
+private List<Degree> degree;
+
+_____________________________________________________
+
+
+ 
 
 
 
