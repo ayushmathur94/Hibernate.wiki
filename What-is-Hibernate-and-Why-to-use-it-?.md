@@ -137,10 +137,11 @@ _________________________________________
 
 3.) ManyToMany  
 Student         Degree
+</pre>
 
+![mtm](https://github.com/ayushmathur94/Hibernate/blob/main/mtm.png)
 
-
-
+<pre>
 class Student{
 @ManyToMany(targetEntity=Degree.class, cascade={CascadeType.ALL})
 @JoinTable(name="DegreeStudentThirdTable", 
@@ -148,6 +149,7 @@ joinColumns={@JoinColumn(name="StudentId"})
 inverseJoinColumns={@JoinColumn(name="DegreeId")})
 private List<Degree> degree;
 
+</pre>
 _____________________________________________________
 
 
