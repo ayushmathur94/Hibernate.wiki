@@ -159,27 +159,10 @@ It contains properties related to the database and its drivers.
 name: hibernate.cfg.xml
  
           
-<?xml version='1.0' encoding='UTF-8'>
-<!DOCTYPE hibernate-configuration PUBLIC 
-               "-//Hibernate/Hibernate Configuration DTD 5.3//EN"
-               "http://hibernate.sourceforge.net/hibernate-configuration-5.3.dtd">
 
 
-<hibernate-configuration>
-   <session-factory>
-      <property name="hbm2ddl.auto">update</property>
-      <property name="dialect">org.hibernate.dialect.Oracle9Dialect</property>
-      <property name="connection.url">jdbc:oracle:thin:@localhost:1521:xe</property>
-      <property name="connection.username">codedecode</property>
-      <property name="connection.password">codedecode</property>
-      <property name="connection.driver_class">oracle.jdbc.driver.OracleDriver</property>
-     <mapping resource="employee.hbm.xml"/>
-     </session-factory>
-    
-</hibernate-configuration> 
 
 
-</pre>
 
 Once we have all the property here , these properties are used to initialize your session factory. (session factory is used to get the session object with which we can get database physical connection)
 
