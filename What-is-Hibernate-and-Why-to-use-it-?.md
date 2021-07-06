@@ -156,6 +156,7 @@ _____________________________________________________
 
 Hibernate Configuration File contains database specific configurations and used to initialize SessionFactory. 
 It contains properties related to the database and its drivers.
+
 name: hibernate.cfg.xml
 
 ![hbxcf](https://github.com/ayushmathur94/Hibernate/blob/main/hbcx.png)     
@@ -171,23 +172,8 @@ ________________________________________________________________________________
 
 Hibernate mapping file is used to map our objects/class with the database tables.
 
-<pre>
-<?xml version='1.0' encoding='UTF-8'?>
-<!DOCTYPE hibernate-mapping PUBLIC 
-   "-//Hibernate/Hibernate Mapping DTD 5.3//EN"
-   "http://hibernate.sourceforge.net/hibernate-mapping-5.3.dtd">
 
-<hibernate-mapping>
-<class name="com.codedecode.Employee" table="empTable">
-  <id name="id">
-   <generator class="assigned"></generator>
-  </id>
 
-<property name="firstName"></property>
-<property name="lastName"></property>
-</class>
-
-</hibernate-mapping>
 
 
 
