@@ -154,17 +154,62 @@ _____________________________________________________
 
 ### What is Hibernate Configuration File ?
 
-Hibernate Configuration File contains database specific configurations and used to initialize SessionFactory.
+Hibernate Configuration File contains database specific configurations and used to initialize SessionFactory. 
+It contains properties related to the database and its drivers.
 name: hibernate.cfg.xml
-
-
-
-
-
-
-If we need to connect to SQL then create another SessionFactory in hibernate configuration file.
-
  
+<pre>          
+<?xml version='1.0' encoding='UTF-8'>
+<!DOCTYPE hibernate-configuration PUBLIC 
+               "-//Hibernate/Hibernate Configuration DTD 5.3//EN"
+               "http://hibernate.sourceforge.net/hibernate-configuration-5.3.dtd">
+
+
+<hibernate-configuration>
+   <session-factory>
+      <property name="hbm2ddl.auto">update</property>
+      <property name="dialect">org.hibernate.dialect.Oracle9Dialect</property>
+      <property name="connection.url">jdbc:oracle:thin:@localhost:1521:xe</property>
+      <property name="connection.username">codedecode</property>
+      <property name="connection.password">codedecode</property>
+      <property name="connection.driver_class">oracle.jdbc.driver.OracleDriver</property>
+     <mapping resource="employee.hbm.xml"/>
+     </session-factory>
+    
+</hibernate-configuration> 
+
+
+</pre>
+
+Once we have all the property here , these properties are used to initialize your session factory. (session factory is used to get the session object with which we can get database physical connection)
+
+
+If we need to connect to SQL then create another SessionFactory in hibernate configuration file with different (database specific) properties.
+
+
+__________________________________________________________________________________________________________________________________
+### What is Hibernate Configuration File ?
+
+Hibernate mapping file is used to map our objects/class with the database tables.
+
+<pre>
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE hibernate-mapping PUBLIC 
+   "-//Hibernate/Hibernate Mapping DTD 5.3//EN"
+   "http://hibernate.sourceforge.net/hibernate-mapping-5.3.dtd">
+
+<hibernate-mapping>
+<class name="com.codedecode.Employee" table="empTable">
+  <id name="id">
+   <generator class="assigned"></generator>
+  </id>
+
+<property name="firstName"></property>
+<property name="lastName"></property>
+</class>
+
+</hibernate-mapping>
+
 
 
 
