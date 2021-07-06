@@ -158,7 +158,7 @@ Hibernate Configuration File contains database specific configurations and used 
 It contains properties related to the database and its drivers.
 name: hibernate.cfg.xml
  
-<pre>          
+          
 <?xml version='1.0' encoding='UTF-8'>
 <!DOCTYPE hibernate-configuration PUBLIC 
                "-//Hibernate/Hibernate Configuration DTD 5.3//EN"
