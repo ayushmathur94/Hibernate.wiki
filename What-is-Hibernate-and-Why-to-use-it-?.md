@@ -168,7 +168,7 @@ If we need to connect to SQL then create another SessionFactory in hibernate con
 
 
 __________________________________________________________________________________________________________________________________
-### What is Hibernate Configuration File ?
+### What is Hibernate Mapping File ?
 
 Hibernate mapping file is used to map our objects/class with the database tables.
 
