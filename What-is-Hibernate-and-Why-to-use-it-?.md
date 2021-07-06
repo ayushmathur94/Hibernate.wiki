@@ -158,10 +158,8 @@ Hibernate Configuration File contains database specific configurations and used 
 It contains properties related to the database and its drivers.
 name: hibernate.cfg.xml
  
-          
 
-
-
+![hbxcf](https://github.com/ayushmathur94/Hibernate/blob/main/hbcx.png)     
 
 
 Once we have all the property here , these properties are used to initialize your session factory. (session factory is used to get the session object with which we can get database physical connection)
