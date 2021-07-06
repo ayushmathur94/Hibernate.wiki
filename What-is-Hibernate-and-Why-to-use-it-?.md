@@ -175,7 +175,11 @@ Hibernate mapping file is used to map our objects/class with the database tables
 
 ![hbmp](https://github.com/ayushmathur94/Hibernate/blob/main/hbmp.png)
 
-
-
-
+<pre>
+hibernate-mapping : root element 
+class : specifies the Persistent class.
+id : specifies the primary key attribute in the class.
+generator : used to specify mechanism to generate the primary key.
+property : specifies the property name of the Persistent class.
+</pre>
 
