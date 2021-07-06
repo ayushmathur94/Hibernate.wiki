@@ -173,7 +173,7 @@ ________________________________________________________________________________
 Hibernate mapping file is used to map our objects/class with the database tables.
 
 
-
+![hbmp](https://github.com/ayushmathur94/Hibernate/blob/main/hbmp.png)
 
 
 
