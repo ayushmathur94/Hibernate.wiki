@@ -228,6 +228,7 @@ The idea behind cache is to reduce the number of database queries.
 ## What is First Level Cache ?
 <pre> 
 &bull; Hibernate First level cache is associated with the Session object. (So remember , SessionFactory gives us the Session object and Session object automatically has the first level cache assiciated with it.) 
+
 &bull; Hibernate First level cache is enabled by default and there is no way to disable it. (Hence hibernate actually gives us some performance by itself, by giving us the first level cache automatically enabled into the Session Object.)
 Still hibernate provides us some methods through which we can delete selected objects from the cache or clear the cache completely.
 
