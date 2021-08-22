@@ -183,3 +183,9 @@ generator : used to specify mechanism to generate the primary key.
 property : specifies the property name of the Persistent class.
 </pre>
 
+## Q What are steps to create a sample App of Hibernate ?
+
+<pre>
+
+
+</pre>
