@@ -206,9 +206,15 @@ Also, we should open a new session for each request in a multithreaded environme
 </pre>
 
 ## Difference between Session get() and load() method ?
-get() loads the data as soon as it's called whereas load() returns a proxy object and loads data only when it's actually required, so 
+<pre>get() loads the data as soon as it's called whereas load() returns a proxy object and loads data only when it's actually required, so 
 load is better because it supports lazy loading.
 
 Since load() throws exception when data is not found, we should use it only when we know data exists.
 
 We should use get() when we <b>want to make sure data exist in database </b>. (data may be present or may not be present) 
+</pre>
+
+
+## What are types of caching in hibernate and describe them.
+
+ 
