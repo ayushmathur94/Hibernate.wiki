@@ -211,4 +211,4 @@ load is better because it supports lazy loading.
 
 Since load() throws exception when data is not found, we should use it only when we know data exists.
 
-We should use get() when we <b>want to make sure data exist in database </b>. 
+We should use get() when we <b>want to make sure data exist in database </b>. (data may be present or may not be present) 
