@@ -217,4 +217,5 @@ We should use get() when we <b>want to make sure data exist in database </b>. (d
 
 ## What are types of caching in hibernate and describe them.
 
+![cahe](https://github.com/ayushmathur94/Hibernate/blob/main/ca.png)
  
