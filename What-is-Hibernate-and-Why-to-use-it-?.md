@@ -218,4 +218,22 @@ We should use get() when we <b>want to make sure data exist in database </b>. (d
 ## What are types of caching in hibernate and describe them.
 There are three types of caches in hibernate caching, namely First Level Cache, Second Level Cache and Query Cache.
 ![cahe](https://github.com/ayushmathur94/Hibernate/blob/main/ca.png)
+
+
+### why we use caching in our application ?
+<pre>Hibernate caches query data to make our application faster and improves performance. (because if we have some data into our cache we don't have to go hit the database again.)
+The idea behind cache is to reduce the number of database queries. 
+</pre>
+
+## What is First Level Cache ?
+<pre> 
+&bull; Hibernate First level cache is associated with the Session object. (So remember , SessionFactory gives us the Session object and Session object automatically has the first level cache assiciated with it.) 
+&bull; Hibernate First level cache is enabled by default and there is no way to disable it. (Hence hibernate actually gives us some performance by itself, by giving us the first level cache automatically enabled into the Session Object.)
+Still hibernate provides us some methods through which we can delete selected objects from the cache or clear the cache completely.
+
+&bull; Any object cached in a session will not be visible to other sessions and when the session is closed all the cached objects will also be lost.
+ 
+</pre>
+
+
  
