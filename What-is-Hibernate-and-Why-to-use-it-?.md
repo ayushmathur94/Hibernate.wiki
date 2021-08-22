@@ -192,9 +192,15 @@ property : specifies the property name of the Persistent class.
 
 
 ## Difference between openSession and getCurrentSession ?
-
-<pre> getCurrentSession() method returns the session bound to the context. (ie. current context session which is
+<pre> 
+getCurrentSession() method returns the session bound to the context. (ie. current context session which is
 going on). Since this session actually belongs to the context of Hibernate , it is okay if you don't close it.
 Once the SessionFactory is closed, this session object gets automatically closed. So you don't have to explicitly 
 write a code to close it.
+
+While 
+
+openSession() method helps in opening a new session. (when we don't use the session which is already in the context of hibernate.)
+Once we create a new session we have to make sure we also close it once we are done with all our operations.
+Also, we should open a new session for each request in a multithreaded environment.
 </pre>
