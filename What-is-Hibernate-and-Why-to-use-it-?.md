@@ -251,9 +251,17 @@ Still hibernate provides us some methods through which we can delete selected ob
 >> &bull; use_second_level_cache , make it true to enable the second level cache. If false , second level cache / ehcache will not be enabled. <br>
 >> &bull; use_query_cache , query level cache should always be used in conjunction with second level cache only. Query level cache will never work with first level cache. So, for making query level cache true, first make second level cache true. <br>
 >> &bull; configurationResourceName , specify the xml file where all the ehcache configs will be done. <br>  
-
+<br>
 
 ![o](https://github.com/ayushmathur94/Hibernate/blob/main/ehr.png)
+
+>> &bull; diskStore : if the cache overflows eg, we have 10 objects capacity on our cache but we have to cache 11th object also. So this is the path 
+where the overflown cache data will be stored. <br>
+>> &bull; defaultCache : This is the section, where all properties related to cache region are specified. <br>
+>> &bull; cache name = "employee"   <<   cache region  <br>
+>> &bull; cache name = "StandardQueryCache" << cache region  <br>
+>> &bull; cache name = "UpdateTimestampsCache"  << cache region  <br>
+<br>
 
 ![p](https://github.com/ayushmathur94/Hibernate/blob/main/ec.PNG)
  
