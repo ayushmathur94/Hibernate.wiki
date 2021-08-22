@@ -204,3 +204,11 @@ openSession() method helps in opening a new session. (when we don't use the sess
 Once we create a new session we have to make sure we also close it once we are done with all our operations.
 Also, we should open a new session for each request in a multithreaded environment.
 </pre>
+
+## Difference between Session get() and load() method ?
+get() loads the data as soon as it's called whereas load() returns a proxy object and loads data only when it's actually required, so 
+load is better because it supports lazy loading.
+
+Since load() throws exception when data is not found, we should use it only when we know data exists.
+
+We should use get() when we <b>want to make sure data exist in database </b>. 
