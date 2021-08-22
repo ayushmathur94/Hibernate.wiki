@@ -245,7 +245,9 @@ Still hibernate provides us some methods through which we can delete selected ob
 </pre>
 
 ## How to configure EHCache 
-&bull; <code>Add hibernate-ehcache dependency in your maven project, if it's not maven then add corresponding jars. </code>
-![eh](https://github.com/ayushmathur94/Hibernate/blob/main/ehz.png)
+![q](https://github.com/ayushmathur94/Hibernate/blob/main/em.PNG)
 
+![o](https://github.com/ayushmathur94/Hibernate/blob/main/ehr.png)
+
+![p](https://github.com/ayushmathur94/Hibernate/blob/main/ec.PNG)
  
