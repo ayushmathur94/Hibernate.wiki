@@ -216,6 +216,6 @@ We should use get() when we <b>want to make sure data exist in database </b>. (d
 
 
 ## What are types of caching in hibernate and describe them.
-
+There are three types of caches in hibernate caching, namely First Level Cache, Second Level Cache and Query Cache.
 ![cahe](https://github.com/ayushmathur94/Hibernate/blob/main/ca.png)
  
