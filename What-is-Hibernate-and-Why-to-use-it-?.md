@@ -16,7 +16,7 @@
 ![hibjpa](https://github.com/ayushmathur94/Hibernate/blob/main/Slide1.JPG)
 
 ### Why hibernate ? why not simple JDBC ?
-<pre> > Hibernate eliminates all the boiler-plate code that comes with JDBC. 
+<pre> > Hibernate eliminates all the boiler-plate code that comes with JDBC. Boiler plate code is nothing but the extensive coding which is required for making JDBC connection to the databases. So many times , you have to write the same type of code again and again to do one particular kind of transaction. Hibernate eliminates that. 
  > It supports HQL (Hibernate Query Language) which is more object oriented. 
  > It provides transaction management implicitly. 
  > Hiberante throws JDBCException or HibernateException which are unchecked exceptions, so we don't 
