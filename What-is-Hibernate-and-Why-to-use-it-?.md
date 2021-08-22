@@ -252,6 +252,7 @@ Still hibernate provides us some methods through which we can delete selected ob
 >> &bull; use_query_cache , query level cache should always be used in conjunction with second level cache only. Query level cache will never work with first level cache. So, for making query level cache true, first make second level cache true. <br>
 >> &bull; configurationResourceName , specify the xml file where all the ehcache configs will be done. <br>  
 
+
 ![o](https://github.com/ayushmathur94/Hibernate/blob/main/ehr.png)
 
 ![p](https://github.com/ayushmathur94/Hibernate/blob/main/ec.PNG)
