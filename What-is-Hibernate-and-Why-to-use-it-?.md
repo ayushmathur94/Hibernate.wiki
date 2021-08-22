@@ -247,7 +247,7 @@ Still hibernate provides us some methods through which we can delete selected ob
 ## How to configure EHCache 
 ![q](https://github.com/ayushmathur94/Hibernate/blob/main/em.PNG)
 
->> <color = red> Here, region.factory specifies your EhCacheFactory , it is the Factory from which we get the object of ehcache. <br>
+>> <font color="red"> Here, region.factory specifies your EhCacheFactory , it is the Factory from which we get the object of ehcache. <br>
 >> use_second_level_cache , make it true to enable the second level cache. If false , second level cache / ehcache will not be enabled. <br>
 >> use_query_cache , query level cache should always be used in conjunction with second level cache only. Query level cache will never work with first level cache. So, for making query level cache true, first make second level cache true. <br>
 >> configurationResourceName , specify the xml file where all the ehcache configs will be done. <br>  
