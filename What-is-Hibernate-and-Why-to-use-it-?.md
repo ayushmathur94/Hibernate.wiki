@@ -236,5 +236,18 @@ Still hibernate provides us some methods through which we can delete selected ob
  
 </pre>
 
+## What is Second Level Cache ?
+<pre>
+&bull; Hibernate Second Level Cache is disabled by default but we can enable it through configuration.
+
+&bull; Currently EHCache and Infinispan provides implementation for Hibernate Second level cache and we can use them.
+
+</pre>
+
+## How to configure EHCache 
+&bull; <code>Add hibernate-ehcache dependency in your maven project, if it's not maven then add corresponding jars. </code>
+
+![eh](https://github.com/ayushmathur94/Hibernate/blob/main/ehx.png)
+
 
  
